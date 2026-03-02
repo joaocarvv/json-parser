@@ -111,7 +111,7 @@ Estrutura Python Final
 # 📂 Estrutura do Projeto
 
 ```
-json-parser-from-scratch/
+json-parser/
 │
 ├── lexer.py        # Responsável pela tokenização
 ├── parser.py       # Responsável pela análise sintática
